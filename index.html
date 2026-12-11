@@ -48,7 +48,7 @@ nav a.cta{color:#fff;background:var(--ink);padding:10px 16px;border-radius:6px}
 .hero .lede{font-size:18px;color:var(--soft);max-width:620px}
 .hero .facts{font-size:14px;color:var(--muted)}
 .hero-photo{flex:1 1 300px;max-width:400px}
-.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;background:var(--mist)}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:10px;display:block;background:var(--mist)}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 
 /* map band */
@@ -144,25 +144,44 @@ footer .mail{font-size:18px;color:var(--gold);font-weight:600}
     <p class="facts">Ph.D. in History, UNC Chapel Hill (2023) · M.A. in Ottoman History, Ankara University (2012) · <a href="https://orcid.org/0000-0002-6404-7022" target="_blank" rel="noopener">ORCID</a> · <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6868466" target="_blank" rel="noopener">SINTA</a></p>
   </div>
   <div class="hero-photo">
-    <img src="profile.jpg" alt="Portrait of Baiquni Hasbi" width="400" height="500">
+    <img src="profile.jpg?v=2026" alt="Portrait of Baiquni Hasbi" width="400" height="500">
   </div>
 </section>
 
 <section class="band" aria-label="The connections my research follows">
   <div class="wrap">
     <div style="flex:1 1 260px">
-      <h2>Aceh to Istanbul, and back</h2>
-      <p>The routes my work follows: diplomatic missions, pilgrims, print and ideas moving between the Malay world, the Hijaz and the Ottoman capital.</p>
+      <h2>Many centres, one connected world</h2>
+      <p>My work has no single centre. Ideas, envoys, pilgrims and print moved among Aceh, Java, the Hijaz, Istanbul, Jerusalem, London, The Hague and Tokyo, and each place reshaped what the others meant.</p>
+      <p style="font-size:13px;color:#8D97AA">Places that recur across my articles, dissertation and <em>Samudra Muslim</em>.</p>
     </div>
-    <svg viewBox="0 0 640 220" role="img" aria-label="Schematic route from Aceh across the Indian Ocean to Jeddah and Istanbul">
-      <path d="M560 170 C 470 120, 330 150, 230 120 S 120 60, 90 40" fill="none" stroke="#5FB3C4" stroke-width="2.5" stroke-dasharray="6 6"/>
-      <path d="M230 120 C 200 150, 180 160, 150 165" fill="none" stroke="#5FB3C4" stroke-width="1.5" stroke-dasharray="3 5" opacity=".7"/>
-      <circle cx="560" cy="170" r="8" fill="#F2C36B"/><circle cx="230" cy="120" r="6" fill="#E9EEF2"/>
-      <circle cx="90" cy="40" r="8" fill="#F2C36B"/><circle cx="150" cy="165" r="5" fill="#E9EEF2"/>
-      <text x="560" y="200" fill="#fff" font-size="15" font-family="Inter" text-anchor="middle">Aceh</text>
-      <text x="252" y="112" fill="#C3CCD6" font-size="13" font-family="Inter">Jeddah · Hijaz</text>
-      <text x="108" y="36" fill="#fff" font-size="15" font-family="Inter">Istanbul</text>
-      <text x="150" y="190" fill="#C3CCD6" font-size="13" font-family="Inter" text-anchor="middle">Hadhramaut</text>
+    <svg viewBox="0 0 660 310" role="img" aria-label="Network linking Aceh and Pasai, Java, the Hijaz, Istanbul, Jerusalem, London, The Hague and Tokyo, with no single centre">
+      <g fill="none" stroke="#5FB3C4" stroke-width="1.8" stroke-dasharray="5 5" opacity=".85">
+        <path d="M428 234 Q 300 120 145 81"/>
+        <path d="M428 234 Q 300 230 190 159"/>
+        <path d="M428 234 Q 230 150 40 34"/>
+        <path d="M477 284 Q 320 220 190 159"/>
+        <path d="M477 284 Q 250 160 40 34"/>
+        <path d="M477 284 Q 580 210 618 104"/>
+        <path d="M145 81 Q 90 40 21 36"/>
+        <path d="M145 81 Q 170 95 171 121"/>
+        <path d="M171 121 Q 185 135 190 159"/>
+        <path d="M428 234 Q 455 265 477 284"/>
+      </g>
+      <g fill="#F2C36B"><circle cx="428" cy="234" r="7"/><circle cx="477" cy="284" r="7"/><circle cx="145" cy="81" r="7"/><circle cx="190" cy="159" r="7"/><circle cx="618" cy="104" r="7"/></g>
+      <g fill="#E9EEF2"><circle cx="171" cy="121" r="5"/><circle cx="21" cy="36" r="5"/><circle cx="40" cy="34" r="5"/></g>
+      <g font-family="Inter" font-size="13" fill="#FFFFFF">
+        <text x="412" y="222" text-anchor="end">Aceh · Pasai</text>
+        <text x="492" y="290">Java</text>
+        <text x="157" y="72">Istanbul</text>
+        <text x="202" y="164">Hijaz · Medina · Mecca</text>
+        <text x="608" y="94" text-anchor="end">Tokyo</text>
+      </g>
+      <g font-family="Inter" font-size="12" fill="#C3CCD6">
+        <text x="183" y="122">Jerusalem</text>
+        <text x="14" y="58">London</text>
+        <text x="50" y="22">The Hague</text>
+      </g>
     </svg>
   </div>
 </section>
@@ -176,9 +195,9 @@ footer .mail{font-size:18px;color:var(--gold);font-weight:600}
       <p>Revising my dissertation into a book on three stages of Indonesian world‑making, 1873–1950, from the Aceh War to the early Republic.</p>
     </div>
     <div class="card">
-      <p class="label">Book · forthcoming</p>
+      <p class="label">Book · forthcoming, in Indonesian</p>
       <h3><em>Samudra Muslim</em></h3>
-      <p>A forthcoming book project.</p>
+      <p>A narrative history of Islamicate societies told from the sea, from seventh‑century Medina to Jerusalem in 1917, and of how colonialism and the nation‑state hardened the boundaries we still argue over.</p>
     </div>
     <div class="card">
       <p class="label">New project</p>
@@ -249,8 +268,9 @@ footer .mail{font-size:18px;color:var(--gold);font-weight:600}
     <div class="group">
       <p class="label">Books &amp; dissertation</p>
       <div class="item"><p class="yr">Forth&shy;coming</p><div class="body">
-        <p class="t"><em>Samudra Muslim</em></p>
-        <p class="meta">Book</p>
+        <p class="t"><em>Samudra Muslim: Sejarah Masyarakat Islamikat dan Pembentukan Dunia Modern</em></p>
+        <p class="meta">Muslim Ocean: A History of Islamicate Societies and the Making of the Modern World · book, in Indonesian</p>
+        <p class="arg">Follows Muslim history from the sea: from Medina and Constantinople to the ports of Samudra Pasai and Aceh, Istanbul's coffeehouses, Java's movement‑era warung and Jerusalem in 1917. It shows Muslims living alongside Jews, Christians, Hindus, Buddhists and Confucians through negotiation, rivalry and real hierarchy, and traces how nineteenth‑century colonialism produced the racialisation of Muslims, the “Golden Age” narrative and the idea of a single “Muslim world”. Written for students, teachers and general readers.</p>
       </div></div>
       <div class="item"><p class="yr">2023</p><div class="body">
         <a class="t" href="https://cdr.lib.unc.edu/concern/dissertations/dz0111278" target="_blank" rel="noopener">Reforming the Unequal International Order: Three Stages of Indonesian Worldmaking Visions (1873–1950)</a>
@@ -293,7 +313,7 @@ footer .mail{font-size:18px;color:var(--gold);font-weight:600}
     <div class="row"><b>Assistant Professor of Global History</b><span>UIN Sultanah Nahrasiyah Lhokseumawe, 2024–present</span></div>
     <div class="row"><b>Head of Research and Publication</b><span>UIN Sultanah Nahrasiyah Lhokseumawe, May 2025–present</span></div>
     <div class="row"><b>Graduate Forum on Southeast Asia</b><span>Asia Research Institute, National University of Singapore, 2025</span></div>
-    <div class="row"><b>Fellowship</b><span>Islam Araştırma Merkezi, June 2024</span></div>
+    <div class="row"><b>Fellowship</b><span>İslâm Araştırmaları Merkezi (İSAM), Istanbul, June 2024</span></div>
     <div class="row"><b>Doctoral scholarship</b><span>Indonesian Ministry of Religious Affairs, 2018–2022</span></div>
     <div class="row"><b>Education</b><span>Ph.D., History, UNC Chapel Hill (2023) · M.A., Ottoman History, Ankara University (2012) · B.Ed., UIN Ar-Raniry (2009)</span></div>
     <div class="row"><b>Languages</b><span>Indonesian and Acehnese (native) · Malay, English (fluent) · Turkish (advanced) · reading Ottoman Turkish and Jawi</span></div>
